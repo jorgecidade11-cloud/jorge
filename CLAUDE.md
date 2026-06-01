@@ -1,57 +1,57 @@
 # CLAUDE.md
 
-This file provides guidance to AI assistants (Claude Code and others) working in this repository.
+Este ficheiro fornece orientações a assistentes de IA (Claude Code e outros) que trabalhem neste repositório.
 
-## Repository Status
+## Estado do Repositório
 
-This repository is currently **empty** — no source files, build system, or dependencies have been committed yet. This CLAUDE.md is the first file in the project and serves as a living document to be updated as the codebase grows.
+Este repositório está atualmente **vazio** — ainda não foram registados ficheiros de código fonte, sistema de build ou dependências. Este CLAUDE.md é o primeiro ficheiro do projeto e serve como documento vivo a ser atualizado à medida que o código cresce.
 
-## Getting Started
+## Primeiros Passos
 
-When adding the first meaningful files to this project, update this document to cover:
+Ao adicionar os primeiros ficheiros significativos ao projeto, atualize este documento para incluir:
 
-- **Project purpose** — what the project does and who uses it
-- **Tech stack** — languages, frameworks, and runtime versions
-- **Directory layout** — where source, tests, config, and assets live
-- **Development setup** — how to install dependencies and run the project locally
-- **Test commands** — how to run the test suite and linters
-- **Build/deploy** — how to build for production and deploy
+- **Propósito do projeto** — o que o projeto faz e quem o utiliza
+- **Stack tecnológica** — linguagens, frameworks e versões de runtime
+- **Estrutura de diretórios** — onde ficam o código fonte, testes, configurações e assets
+- **Configuração de desenvolvimento** — como instalar dependências e correr o projeto localmente
+- **Comandos de teste** — como correr a suite de testes e os linters
+- **Build/deploy** — como compilar para produção e fazer deploy
 
-## Development Conventions
+## Convenções de Desenvolvimento
 
-### Branching
+### Branches
 
-- Feature branches follow the pattern `claude/<short-description>-<id>`
-- Commit directly to the designated feature branch; never push to `main` without a PR
+- Branches de funcionalidade seguem o padrão `claude/<descrição-curta>-<id>`
+- Faça commit diretamente no branch de funcionalidade designado; nunca faça push para `main` sem um PR
 
-### Commit Messages
+### Mensagens de Commit
 
-- Use imperative mood: `Add feature`, `Fix bug`, `Update docs`
-- Keep the subject line under 72 characters
-- Focus on the *why* rather than the *what*
+- Use o modo imperativo: `Adicionar funcionalidade`, `Corrigir bug`, `Atualizar docs`
+- Mantenha a linha de assunto abaixo de 72 caracteres
+- Foque-se no *porquê* em vez do *quê*
 
-### Code Style
+### Estilo de Código
 
-- Conventions will be defined here once a language/framework is chosen
-- Prefer linting/formatting tools configured in the repo (e.g., ESLint, Prettier, Ruff, gofmt) over manual style enforcement
+- As convenções serão definidas aqui assim que uma linguagem/framework for escolhida
+- Prefira ferramentas de linting/formatação configuradas no repositório (ex: ESLint, Prettier, Ruff, gofmt) em vez de aplicação manual de estilo
 
-### Security
+### Segurança
 
-- Never commit secrets, credentials, API keys, or `.env` files
-- Use environment variables or a secrets manager for sensitive values
-- Validate all user input at system boundaries
+- Nunca registe segredos, credenciais, chaves de API ou ficheiros `.env`
+- Use variáveis de ambiente ou um gestor de segredos para valores sensíveis
+- Valide toda a entrada do utilizador nas fronteiras do sistema
 
-## AI Assistant Instructions
+## Instruções para Assistentes de IA
 
-- **Read this file first** before making any changes
-- **Prefer editing existing files** over creating new ones
-- **Do not add comments** unless the reason is genuinely non-obvious
-- **Match the existing style** of whatever code is already present
-- **Ask before large refactors** — confirm scope with the user before restructuring the codebase
-- **Update this file** whenever a meaningful new convention, tool, or structure is introduced
+- **Leia este ficheiro primeiro** antes de fazer qualquer alteração
+- **Prefira editar ficheiros existentes** em vez de criar novos
+- **Não adicione comentários** a menos que o motivo seja genuinamente não óbvio
+- **Siga o estilo existente** do código já presente
+- **Pergunte antes de grandes refactorizações** — confirme o âmbito com o utilizador antes de reestruturar o código
+- **Atualize este ficheiro** sempre que uma nova convenção, ferramenta ou estrutura relevante for introduzida
 
-## Repository Metadata
+## Metadados do Repositório
 
-- **Owner:** jorgecidade11-cloud
-- **Remote:** `jorgecidade11-cloud/jorge`
-- **Primary branch:** `main`
+- **Proprietário:** jorgecidade11-cloud
+- **Remoto:** `jorgecidade11-cloud/jorge`
+- **Branch principal:** `main`
