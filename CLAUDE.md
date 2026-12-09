@@ -4,18 +4,23 @@ Este ficheiro fornece orientações a assistentes de IA (Claude Code e outros) q
 
 ## Estado do Repositório
 
-Este repositório está atualmente **vazio** — ainda não foram registados ficheiros de código fonte, sistema de build ou dependências. Este CLAUDE.md é o primeiro ficheiro do projeto e serve como documento vivo a ser atualizado à medida que o código cresce.
+O repositório contém o **Manual de Processos de RH e DP da BRJ** (documentação, sem código).
 
-## Primeiros Passos
+- **Propósito:** definir processos, fluxos, prazos, validações e pendências de RH/DP (admissão, SST — ASO/PCMSO/PGR/EPI, benefícios, folha, férias, desligamento, R&S e motoristas próprios CNH D/E). Drivers do Mercado Livre estão fora do escopo.
+- **Público:** equipe de RH/DP da BRJ (gestão, analista e assistentes de DP, analista de RH, estagiário e prestadora de R&S).
+- **Idioma:** português do Brasil, legislação trabalhista brasileira (CLT, NRs, eSocial).
 
-Ao adicionar os primeiros ficheiros significativos ao projeto, atualize este documento para incluir:
+## Estrutura de Diretórios
 
-- **Propósito do projeto** — o que o projeto faz e quem o utiliza
-- **Stack tecnológica** — linguagens, frameworks e versões de runtime
-- **Estrutura de diretórios** — onde ficam o código fonte, testes, configurações e assets
-- **Configuração de desenvolvimento** — como instalar dependências e correr o projeto localmente
-- **Comandos de teste** — como correr a suite de testes e os linters
-- **Build/deploy** — como compilar para produção e fazer deploy
+- `docs/rh/README.md` — índice, escopo, papéis e matriz RACI
+- `docs/rh/01-…11-*.md` — capítulos do manual (um processo por ficheiro)
+- `docs/rh/controle-rh-brj.xlsx` — planilha de controle de vencimentos e pendências (fórmulas com `TODAY()`)
+
+## Manutenção
+
+- Ao alterar um prazo ou responsável, atualize todos os capítulos que o citam (sobretudo `07-calendario-de-rotinas.md` e `09-pendencias-validacoes-indicadores.md`).
+- A planilha é gerada por script; ao mudar colunas, mantenha as fórmulas de status coerentes com os prazos do manual.
+- Revisão semestral do manual em junho e dezembro.
 
 ## Convenções de Desenvolvimento
 
